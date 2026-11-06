@@ -25,6 +25,7 @@ Outside of programming, I like chess and anime.
 
 - [ai-window-manager](https://github.com/Nerver-zip/ai-window-manager) — Self-hosted monitor and scheduler that automatically starts new Codex, Antigravity and Claude Code usage windows when it’s safe and on schedule.
 - [chess-engine](https://github.com/Nerver-zip/chess-engine) — A C++ chess engine with a Raylib GUI, built to learn chess programming.
+- [chess-database-api](https://github.com/Nerver-zip/chess-databadatabase-api) — Self-hosted Rust chess API and CLI for curated game discovery, canonical PGN retrieval, and exact opening statistics.
 - [fisiotrack](https://github.com/Nerver-zip/fisiotrack) — Patient records and scheduling for a physiotherapy clinic's local network. C++ and React.
 - [moodle-storage-tui](https://github.com/Nerver-zip/moodle-storage-tui) — Manage private Moodle files from the terminal. C++.
 - [resistorlens](https://github.com/Nerver-zip/resistorlens) — An Android app for reading resistor bands through manual color sampling. Java.
