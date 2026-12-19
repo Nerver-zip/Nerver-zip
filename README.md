@@ -23,9 +23,10 @@ Outside of programming, I like chess and anime.
 
 ## Some projects
 
+- [mini-car-racing-decomp](https://github.com/Nerver-zip/mini-car-racing-decomp) — Decompilation and C++20 rebuild of Asphalt Duell (2001), a classic PC racing game, running natively on Windows and Linux.
 - [ai-window-manager](https://github.com/Nerver-zip/ai-window-manager) — Self-hosted monitor and scheduler that automatically starts new Codex, Antigravity and Claude Code usage windows when it’s safe and on schedule.
 - [chess-engine](https://github.com/Nerver-zip/chess-engine) — A C++ chess engine with a Raylib GUI, built to learn chess programming.
-- [chess-database-api](https://github.com/Nerver-zip/chess-databadatabase-api) — Self-hosted Rust chess API and CLI for curated game discovery, canonical PGN retrieval, and exact opening statistics.
+- [chess-database-api](https://github.com/Nerver-zip/chess-database-api) — Self-hosted Rust chess API and CLI for curated game discovery, canonical PGN retrieval, and exact opening statistics.
 - [fisiotrack](https://github.com/Nerver-zip/fisiotrack) — Patient records and scheduling for a physiotherapy clinic's local network. C++ and React.
 - [moodle-storage-tui](https://github.com/Nerver-zip/moodle-storage-tui) — Manage private Moodle files from the terminal. C++.
 - [resistorlens](https://github.com/Nerver-zip/resistorlens) — An Android app for reading resistor bands through manual color sampling. Java.
