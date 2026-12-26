@@ -22,8 +22,8 @@ Outside of programming, I like chess and anime.
 </p>
 
 ## Some projects
-
 - [mini-car-racing-decomp](https://github.com/Nerver-zip/mini-car-racing-decomp) — Decompilation and C++20 rebuild of Asphalt Duell (2001), a classic PC racing game, running natively on Windows and Linux.
+- [couchlight](https://github.com/Nerver-zip/couchlight) — Stream movies from your Android phone or Dropbox straight to your devices over Wi-Fi via DLNA.
 - [ai-window-manager](https://github.com/Nerver-zip/ai-window-manager) — Self-hosted monitor and scheduler that automatically starts new Codex, Antigravity and Claude Code usage windows when it’s safe and on schedule.
 - [chess-engine](https://github.com/Nerver-zip/chess-engine) — A C++ chess engine with a Raylib GUI, built to learn chess programming.
 - [chess-database-api](https://github.com/Nerver-zip/chess-database-api) — Self-hosted Rust chess API and CLI for curated game discovery, canonical PGN retrieval, and exact opening statistics.
